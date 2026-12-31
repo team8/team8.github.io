@@ -19,6 +19,11 @@ Sponsors1:
     url: https://www.fabworks.com/
     paragraph: <a href="https://www.fabworks.com/">Fabworks</a> is an online sheet metal fabrication and rapid laser-cutting manufacturer that produces custom parts for our robots. Its partnership with Team 8 has greatly sped up our fabrication and prototyping process, allowing for quick robot assembly to maximize software development.
 
+  - REV:
+    image: /assets/img/sponsors/rev-robotics.png
+    url: https://www.revrobotics.com/
+    paragraph: <a href="https://www.revrobotics.com/">REV Robtics</a> is a robotics hardware manufacturer and supplier that designs our motors, controllers, drivetrains, and structural kits for robots. Its partnership with Team 8 has greatly sped up our drivetrain and mechanism builds, and their products have proved reliable and useful for our competitiveness.
+
 #  - TEConnectivity:
 #    image: /assets/img/sponsors/TEconnectivity.png
 #    paragraph: TE Connectivity manufactures sensors and connectors able to function in harsh environments, enabling advancements in fields like industrial applications and medical technology. Named among 'World's Most Admired Companies' by FORTUNE, TE Connectivity’s work focuses on developing technology for a connected and sustainable future. Paly Robotics is grateful to be supported by them.
